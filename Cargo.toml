@@ -1,0 +1,8 @@
+[package]
+name = "throng-sandbox"
+version = "0.1.0"
+edition = "2021"
+description = "A tiny crate for trying throng on GitHub."
+license = "MIT"
+
+[dependencies]
