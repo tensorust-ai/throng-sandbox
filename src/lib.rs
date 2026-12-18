@@ -12,6 +12,9 @@ pub fn words(line: &str) -> Vec<&str> {
             start = i + 1;
         }
     }
+    if start < line.len() {
+        out.push(&line[start..]);
+    }
     out
 }
 
