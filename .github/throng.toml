@@ -4,4 +4,4 @@ model = ""          # empty: the provider's default
 agents = 3          # agents working in parallel
 budget_usd = 5.0    # hard cap on model spend per run
 autofix = false     # true: fix failing checks on pull request branches
-review = false      # true: review new pull requests and post verified fixes
+review = true       # App dispatch enabled. Workflow runs review plans only.
